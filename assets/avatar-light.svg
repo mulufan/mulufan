@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 460" width="920" height="920">
+<defs>
+<linearGradient id="ring" x1="0" x2="1" y1="0" y2="0"><stop offset=".42" stop-color="#6b7580"/><stop offset=".62" stop-color="#d4570a"/></linearGradient>
+<linearGradient id="visor" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#323a46"/><stop offset=".55" stop-color="#1f2328"/></linearGradient>
+<clipPath id="disc"><circle cx="230" cy="230" r="215"/></clipPath>
+<clipPath id="vis"><path d="M230 151 L270 153 Q293 157 294 181 L292 232 Q290 250 278 262 L254 285 L206 285 L182 262 Q170 250 168 232 L166 181 Q167 157 190 153 Z"/></clipPath>
+</defs>
+<rect width="460" height="460" fill="#ffffff"/>
+<circle cx="230" cy="230" r="215" fill="#f6f8fa"/>
+
+<!-- pipeline links -->
+<g fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#6b7580"><path d="M209 59H169L121 91M90 124L73 147V173M73 216V245L75 266M127 107H157L172 122M95 194H134M230 80V97"/></g>
+<g stroke="#d4570a"><path d="M251 59H291L324 91M356 124L381 148V173M382 217V266M318 107H303L288 122M359 194H326"/></g>
+</g>
+<g fill="#6b7580"><circle cx="169" cy="59" r="4"/><circle cx="73" cy="147" r="4"/><circle cx="73" cy="243" r="4"/><circle cx="115" cy="194" r="3.5"/></g>
+<g fill="#d4570a"><circle cx="291" cy="59" r="4"/><circle cx="381" cy="148" r="4.5"/><circle cx="382" cy="243" r="4"/><circle cx="344" cy="194" r="3.5"/></g>
+
+<!-- badges -->
+<g fill="#ffffff" stroke-width="2.4">
+<g stroke="#6b7580"><circle cx="230" cy="59" r="21"/><circle cx="106" cy="107" r="22"/><circle cx="73" cy="194" r="22"/><circle cx="75" cy="288" r="22"/></g>
+<g stroke="#d4570a"><circle cx="340" cy="107" r="22"/><circle cx="381" cy="194" r="22"/><circle cx="382" cy="288" r="22"/></g>
+</g>
+<g fill="none" stroke="#4a525c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M224 49.500L240 59L224 68.500Z"/>
+<circle cx="100" cy="98" r="3.500"/><circle cx="100" cy="117" r="3.500"/><circle cx="114" cy="102" r="3.500"/><path d="M100 101.500V113.500M114 105.500Q114 111 103 114"/>
+<circle cx="73" cy="194" r="8.500"/><circle cx="73" cy="194" r="3"/>
+<path stroke-width="4" stroke-linecap="butt" d="M73 185.500V181M73 202.500V207M64.500 194H60M81.500 194H86M67 188L63.800 184.800M79 188L82.200 184.800M67 200L63.800 203.200M79 200L82.200 203.200"/>
+<path d="M62 283L75 279L88 283V294L75 298L62 294ZM62 283L75 286L88 283M75 286V298M68.500 285V296M81.500 285V296" stroke-width="2"/>
+</g>
+<g fill="none" stroke="#d4570a" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round">
+<path d="M349 106V116H331V98H343M335.500 106L340 111L350 98"/>
+<circle cx="369" cy="194" r="3.500"/><circle cx="381" cy="194" r="3.500"/><circle cx="393" cy="194" r="3.500"/><path d="M372.500 194H377.500M384.500 194H389.500"/>
+<path d="M371 290H376V298H371ZM380 284H385V298H380ZM389 277H394V298H389Z" stroke-width="2.200"/>
+</g>
+
+<!-- jacket -->
+<g clip-path="url(#disc)" stroke="#6b7580" stroke-width="2.400" stroke-linejoin="round">
+<path fill="#e9edf1" d="M128 316L72 346Q56 356 50 378L36 460H230V330Z"/>
+<path fill="#d3dae1" d="M332 316L388 346Q404 356 410 378L424 460H230V330Z"/>
+<path fill="#ffffff" d="M72 346L104 340L134 372L128 384L96 352L62 358Z"/>
+<path fill="#e9edf1" d="M388 346L356 340L326 372L332 384L364 352L398 358Z"/>
+<path fill="none" d="M98 356L112 460M362 356L348 460"/>
+<!-- neck and hood interior -->
+<path fill="#4a525c" d="M160 258H300L292 316L230 352L168 316Z"/>
+<path fill="#323a46" stroke="none" d="M230 258H299L291 315L230 350.500Z"/>
+<!-- collar -->
+<path fill="#ffffff" d="M160 246Q128 252 121 282L114 318L178 372L198 460H230V350L182 314Q164 296 160 246Z"/>
+<path fill="#e9edf1" d="M300 246Q332 252 339 282L346 318L282 372L262 460H230V350L278 314Q296 296 300 246Z"/>
+<path fill="#e9edf1" stroke="none" d="M122.500 283L116 317L178 370L199 459H207L189 362L136 312Q128 300 122.500 283Z"/>
+<path fill="#d3dae1" stroke="none" d="M337.500 283L344 317L282 370L261 459H253L271 362L324 312Q332 300 337.500 283Z"/>
+</g>
+<g clip-path="url(#disc)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#6b7580" stroke-width="4" d="M137 312L189 361L207 462"/>
+<path stroke="#d4570a" stroke-width="5" d="M323 312L271 361L253 462M362 350L386 355"/>
+<path stroke="#6b7580" stroke-width="4" d="M98 350L74 355"/>
+<path stroke="#6b7580" stroke-width="2.400" d="M230 350V460"/>
+<rect x="225" y="354" width="10" height="26" rx="3" fill="#d4570a" stroke="#ffffff" stroke-width="2"/>
+</g>
+
+<!-- ear pods -->
+<g stroke="#6b7580" stroke-width="2.400">
+<rect x="139" y="168" width="26" height="74" rx="13" fill="#d3dae1"/><rect x="295" y="168" width="26" height="74" rx="13" fill="#d3dae1"/>
+<ellipse cx="141" cy="205" rx="10" ry="31" fill="#ffffff"/><ellipse cx="319" cy="205" rx="10" ry="31" fill="#d4570a"/>
+<ellipse cx="140" cy="205" rx="4.500" ry="19" fill="#6b7580" stroke="none"/><ellipse cx="320" cy="205" rx="4.500" ry="19" fill="#ffffff" stroke="none"/>
+</g>
+
+<!-- helmet -->
+<g stroke="#6b7580" stroke-width="2.400" stroke-linejoin="round">
+<path fill="#ffffff" d="M230 97C188 97 158 120 154 164L153 226L163 263L204 304L230 308Z"/>
+<path fill="#e9edf1" d="M230 97C272 97 302 120 306 164L307 226L297 263L256 304L230 308Z"/>
+<path fill="#d3dae1" stroke="none" d="M256 99Q302 112 306 164L307 226L297 263L256 304L248 286H254L278 262Q290 250 292 232L294 181Q293 157 270 153L249 130Z"/>
+<path fill="#e9edf1" stroke="none" d="M163 263L204 304L212 286H206L182 260Z"/>
+<path fill="#d3dae1" d="M204 99Q230 94 256 99L249 130H211Z"/>
+<path fill="none" d="M211 130L190 153M249 130L270 153M163 263L182 260M297 263L278 260M204 304L212 286M256 304L248 286"/>
+<path fill="none" d="M230 97C188 97 158 120 154 164L153 226L163 263L204 304L230 308L256 304L297 263L307 226L306 164C302 120 272 97 230 97Z" stroke-width="3"/>
+<path fill="url(#visor)" stroke="#4a525c" stroke-width="3" d="M230 151L270 153Q293 157 294 181L292 232Q290 250 278 262L254 285H206L182 262Q170 250 168 232L166 181Q167 157 190 153Z"/>
+</g>
+<path clip-path="url(#vis)" d="M160 150H206L166 232H160Z" fill="#ffffff" opacity=".09"/>
+<!-- M as a commit graph -->
+<path fill="none" stroke="#ff8f47" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M197 244V189L230 221L263 189V244"/>
+<g fill="#ffffff" stroke="#ff8f47" stroke-width="3.500"><circle cx="197" cy="189" r="5.500"/><circle cx="263" cy="189" r="5.500"/><circle cx="230" cy="221" r="5.500"/><circle cx="197" cy="244" r="5.500"/><circle cx="263" cy="244" r="5.500"/></g>
+
+<circle cx="230" cy="230" r="216" fill="none" stroke="url(#ring)" stroke-width="4"/>
+</svg>
